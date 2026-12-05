@@ -9,7 +9,7 @@
    GOOGLE FONT
 ========================================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+/* Inter is loaded with <link> tags in each page's <head> for faster rendering. */
 
 
 /* =========================================================
@@ -2779,4 +2779,343 @@ p {
         bottom: -110px;
     }
 
+}
+
+
+/* =========================================================
+   SITE-WIDE IMPROVEMENTS – DECEMBER 2026
+   Floating WhatsApp, footer bottom, mobile hero spacing,
+   homepage slide titles and Fun Zone page.
+========================================================= */
+
+/* Floating WhatsApp button (all pages) */
+.whatsapp-float {
+    gap: 10px;
+    width: auto;
+    min-width: 58px;
+    height: 58px;
+    padding: 0 14px;
+    background: #25d366;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 700;
+    box-shadow: 0 10px 28px rgba(18, 140, 74, 0.35);
+}
+
+.whatsapp-float svg {
+    flex-shrink: 0;
+    display: block;
+}
+
+.whatsapp-float-label {
+    display: none;
+    white-space: nowrap;
+}
+
+.whatsapp-float::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55);
+    animation: whatsapp-pulse 2.8s ease-out infinite;
+    pointer-events: none;
+}
+
+.whatsapp-float:hover,
+.whatsapp-float:focus-visible {
+    background: #1ebe5b;
+}
+
+.whatsapp-float:focus-visible {
+    outline: 3px solid #0b2d4f;
+    outline-offset: 3px;
+}
+
+@keyframes whatsapp-pulse {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55); }
+    70% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+@media (min-width: 900px) {
+    .whatsapp-float {
+        padding: 0 20px 0 16px;
+    }
+
+    .whatsapp-float-label {
+        display: inline;
+    }
+}
+
+@media (max-width: 700px) {
+    .whatsapp-float {
+        width: 54px;
+        min-width: 54px;
+        height: 54px;
+        padding: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .whatsapp-float::before {
+        animation: none;
+    }
+}
+
+/* Footer bottom row with Fun Zone link */
+.footer .footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 24px;
+    text-align: left;
+}
+
+.footer .footer-bottom .footer-fun-link {
+    display: inline;
+    margin: 0;
+    color: #93c5fd;
+    font-weight: 600;
+}
+
+.footer .footer-bottom .footer-fun-link:hover {
+    color: #ffffff;
+}
+
+@media (max-width: 700px) {
+    .footer .footer-bottom {
+        justify-content: center;
+        text-align: center;
+        padding-bottom: 70px;
+    }
+}
+
+/* Homepage: secondary slide titles look like the main title */
+.home-hero .home-slide-title {
+    margin: 0 0 24px;
+    color: #ffffff;
+    font-size: clamp(46px, 5.2vw, 72px);
+    line-height: 1.04;
+    letter-spacing: -2px;
+}
+
+.home-hero .home-slide-title span {
+    color: #78adff;
+}
+
+/* Dedicated service pages: shorter hero on phones */
+@media (max-width: 600px) {
+    .hero-grid {
+        gap: 28px;
+        padding: 44px 0 40px;
+    }
+
+    .hero h1 {
+        font-size: clamp(32px, 9vw, 42px);
+        margin-bottom: 16px;
+    }
+
+    .hero-panel {
+        padding: 20px;
+    }
+
+    .hero-panel h2 {
+        font-size: 22px;
+    }
+
+    .hero-panel-items {
+        gap: 10px;
+    }
+}
+
+/* Fun Zone page */
+.fun-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 90px 0 80px;
+    background:
+        radial-gradient(circle at 85% 30%, rgba(56, 189, 248, 0.25), transparent 45%),
+        linear-gradient(135deg, #061a33 0%, #0b3d6e 60%, #155e9c 100%);
+    color: #ffffff;
+}
+
+.fun-hero .container {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(260px, 0.9fr);
+    gap: 50px;
+    align-items: center;
+}
+
+.fun-hero h1 {
+    margin-bottom: 18px;
+    color: #ffffff;
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+}
+
+.fun-hero p {
+    max-width: 600px;
+    color: #dbeafe;
+    font-size: 18px;
+}
+
+.fun-kicker {
+    display: inline-block;
+    margin-bottom: 16px;
+    padding: 6px 14px;
+    border: 1px solid rgba(147, 197, 253, 0.5);
+    border-radius: 999px;
+    background: rgba(36, 120, 255, 0.18);
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.fun-dialogue {
+    display: grid;
+    gap: 14px;
+}
+
+.fun-bubble {
+    max-width: 92%;
+    padding: 16px 20px;
+    border-radius: 18px 18px 18px 4px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow: 0 12px 30px rgba(2, 12, 27, 0.25);
+    animation: fun-bubble-in 0.6s ease both;
+}
+
+.fun-bubble.reply {
+    justify-self: end;
+    border-radius: 18px 18px 4px 18px;
+    background: #2478ff;
+    border-color: #2478ff;
+}
+
+.fun-bubble:nth-child(2) { animation-delay: 0.4s; }
+.fun-bubble:nth-child(3) { animation-delay: 0.8s; }
+.fun-bubble:nth-child(4) { animation-delay: 1.2s; }
+
+@keyframes fun-bubble-in {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fun-breathe {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.fun-breathe-circle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #e0efff 0%, #bcdcff 60%, #8fc1ff 100%);
+    box-shadow: 0 0 0 14px rgba(36, 120, 255, 0.08), 0 0 0 30px rgba(36, 120, 255, 0.05);
+    color: #0b2d4f;
+    font-size: 18px;
+    font-weight: 800;
+    animation: fun-breathe 8s ease-in-out infinite;
+}
+
+@keyframes fun-breathe {
+    0%, 100% { transform: scale(0.82); }
+    50% { transform: scale(1.08); }
+}
+
+.fun-game-card {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 26px;
+    align-items: start;
+    padding: 30px;
+    border: 1px solid #dfe7ef;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 14px 36px rgba(15, 23, 42, 0.07);
+}
+
+.fun-game-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 110px;
+    height: 110px;
+    border-radius: 26px;
+    background: linear-gradient(145deg, #0f766e, #0b3d6e);
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.fun-game-card h3 {
+    margin-bottom: 6px;
+    font-size: 26px;
+}
+
+.fun-tag {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: #e8f1ff;
+    color: #1d4ed8;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.fun-feature-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 24px;
+    margin: 18px 0;
+    padding-left: 20px;
+    color: #475569;
+}
+
+.fun-note {
+    margin-top: 28px;
+    text-align: center;
+    color: #64748b;
+}
+
+@media (max-width: 800px) {
+    .fun-hero {
+        padding: 60px 0 56px;
+    }
+
+    .fun-hero .container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .fun-game-card {
+        grid-template-columns: 1fr;
+    }
+
+    .fun-feature-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fun-bubble,
+    .fun-breathe-circle {
+        animation: none;
+    }
 }
