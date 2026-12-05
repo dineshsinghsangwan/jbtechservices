@@ -2788,43 +2788,51 @@ p {
    homepage slide titles and Fun Zone page.
 ========================================================= */
 
-/* Floating WhatsApp button (all pages) */
+/* Floating WhatsApp button (all pages): round icon button */
 .whatsapp-float {
-    gap: 10px;
-    width: auto;
-    min-width: 58px;
-    height: 58px;
-    padding: 0 14px;
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    min-width: 60px;
+    height: 60px;
+    padding: 0;
+    overflow: visible;
     background: #25d366;
-    border-radius: 999px;
-    font-size: 15px;
-    font-weight: 700;
-    box-shadow: 0 10px 28px rgba(18, 140, 74, 0.35);
+    color: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 10px 26px rgba(18, 140, 74, 0.35);
 }
 
 .whatsapp-float svg {
     flex-shrink: 0;
     display: block;
+    width: 32px;
+    height: 32px;
 }
 
 .whatsapp-float-label {
     display: none;
-    white-space: nowrap;
 }
 
 .whatsapp-float::before {
     content: "";
     position: absolute;
     inset: 0;
-    border-radius: inherit;
-    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55);
+    border-radius: 50%;
     animation: whatsapp-pulse 2.8s ease-out infinite;
     pointer-events: none;
 }
 
 .whatsapp-float:hover,
 .whatsapp-float:focus-visible {
+    color: #ffffff;
     background: #1ebe5b;
+    transform: translateY(-3px);
 }
 
 .whatsapp-float:focus-visible {
@@ -2833,27 +2841,23 @@ p {
 }
 
 @keyframes whatsapp-pulse {
-    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55); }
-    70% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+    70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
     100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
-}
-
-@media (min-width: 900px) {
-    .whatsapp-float {
-        padding: 0 20px 0 16px;
-    }
-
-    .whatsapp-float-label {
-        display: inline;
-    }
 }
 
 @media (max-width: 700px) {
     .whatsapp-float {
+        right: 16px;
+        bottom: 16px;
         width: 54px;
         min-width: 54px;
         height: 54px;
-        padding: 0;
+    }
+
+    .whatsapp-float svg {
+        width: 29px;
+        height: 29px;
     }
 }
 
