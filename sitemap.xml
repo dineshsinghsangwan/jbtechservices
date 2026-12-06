@@ -1,89 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <url>
-        <loc>https://jbtechservices.in/</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>1.0</priority>
-    </url>
-
-    <url>
-        <loc>https://jbtechservices.in/services.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://jbtechservices.in/business-connectivity.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://jbtechservices.in/business-telecom-products.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://jbtechservices.in/enterprise-telecom.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://jbtechservices.in/cloud-communication.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://jbtechservices.in/cloud-telephony.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://jbtechservices.in/business-calling.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://jbtechservices.in/international-communication.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://jbtechservices.in/gem-services.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://jbtechservices.in/about.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>0.7</priority>
-    </url>
-
-    <url>
-        <loc>https://jbtechservices.in/contact.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://jbtechservices.in/fun-zone.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>0.3</priority>
-    </url>
-
-    <url>
-        <loc>https://jbtechservices.in/riverborn-privacy.html</loc>
-        <lastmod>2026-12-05</lastmod>
-        <priority>0.2</priority>
-    </url>
-
+  <url>
+    <loc>https://jbtechservices.in/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/services.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/website-development.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/app-development.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/digital-ads.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/seo-local-search.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/social-media.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/branding-design.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/ecommerce.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/website-maintenance.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/it-products.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/work.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/pricing.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/about.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/blog.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/blog-why-small-business-needs-website.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/blog-google-business-profile-tips.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/blog-rent-or-buy-laptops.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/contact.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/fun-zone.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://jbtechservices.in/riverborn-privacy.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
