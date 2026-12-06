@@ -89,8 +89,8 @@ ul { margin: 0; padding-left: 1.2em; }
 .menu { display: flex; align-items: center; gap: 4px; list-style: none; margin: 0; padding: 0; }
 .menu a { display: block; padding: 10px 12px; color: var(--white); text-decoration: none; font-size: 15px; border-radius: 8px; }
 .menu a:hover, .menu a[aria-current="page"] { background: rgba(255, 255, 255, .1); color: var(--white); }
-.menu .btn { margin-left: 8px; padding: 0 18px; }
-.menu .btn:hover { background: #d8efb0; }
+.menu .btn, .menu a.btn { display: inline-flex; margin-left: 8px; padding: 0 18px; color: var(--green-deep); }
+.menu .btn:hover, .menu a.btn:hover { background: #d8efb0; color: var(--green-deep); }
 .menu-toggle { display: none; background: transparent; border: 2px solid rgba(255, 255, 255, .5); color: var(--white); width: 48px; height: 44px; border-radius: 10px; cursor: pointer; }
 .menu-toggle svg { width: 22px; height: 22px; }
 @media (max-width: 960px) {
@@ -257,7 +257,7 @@ tr:last-child td { border-bottom: 0; }
 .foot-base { max-width: var(--max); margin: 40px auto 0; padding-top: 20px; border-top: 1px solid rgba(230, 245, 200, .2); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #cfe6dc; }
 
 /* WhatsApp float */
-.wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 60; display: grid; place-items: center; width: 60px; height: 60px; border-radius: 50%; background: var(--wa); color: var(--white); box-shadow: 0 10px 24px -8px rgba(0, 0, 0, .5); }
+.wa-float { position: fixed; left: 20px; bottom: 20px; z-index: 60; display: grid; place-items: center; width: 60px; height: 60px; border-radius: 50%; background: var(--wa); color: var(--white); box-shadow: 0 10px 24px -8px rgba(0, 0, 0, .5); }
 .wa-float:hover { color: var(--white); background: #1fbd5a; }
 .wa-float svg { width: 32px; height: 32px; }
 
