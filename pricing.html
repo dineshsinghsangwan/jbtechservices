@@ -79,7 +79,16 @@
 <script src="https://storage.googleapis.com/mychatbot-widget-assets/v1/widget.js"></script>
 <div id="my-chat-widget-container"></div>
 <script>
+  // Keep the chat launcher at the bottom right, opposite the WhatsApp button
+  // (bottom left). The widget remembers where a visitor dragged it, so clear
+  // that saved spot before mounting.
+  try {
+    Object.keys(localStorage).forEach(function (k) {
+      if (k.indexOf('mcb_widget_position_') === 0) localStorage.removeItem(k);
+    });
+  } catch (e) {}
   MyChatBot.mount('#my-chat-widget-container', {
+    button_position: 'right',
     account_id: "3f5c1509-916f-4417-8f5d-5bcc8deb1908",
     widget_id: "site-52710",
     api_url: 'https://api.mychatbot.app',
