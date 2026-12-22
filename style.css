@@ -107,11 +107,13 @@ ul { margin: 0; padding-left: 1.2em; }
 .sub-toggle { display: grid; place-items: center; width: 24px; height: 32px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
 .sub-toggle svg { width: 15px; height: 15px; transition: transform .2s ease; }
 .sub { list-style: none; margin: 0; padding: 8px 0; }
+.sub-head { padding: 9px 20px 5px; font-size: 13px; font-weight: 600; color: var(--sub); }
 .menu-toggle { display: none; background: var(--soft); border: 0; color: var(--ink); width: 48px; height: 44px; border-radius: 12px; cursor: pointer; }
 .menu-toggle svg { width: 24px; height: 24px; }
 @media (min-width: 1081px) {
     .sub { position: absolute; left: -20px; top: 100%; width: 290px; background: var(--white); border-radius: 12px; box-shadow: 0 16px 40px rgba(15, 23, 42, .16); visibility: hidden; opacity: 0; transform: translateY(8px); transition: opacity .2s ease, transform .2s ease, visibility .2s; }
     .has-sub:hover .sub, .has-sub.open .sub { visibility: visible; opacity: 1; transform: none; }
+    .sub { display: grid; grid-auto-flow: column; grid-template-rows: repeat(10, auto); width: 580px; }
     .menu .sub a { padding: 9px 20px; font-size: 15px; }
     .menu .sub a:hover { background: var(--soft); }
 }
@@ -130,6 +132,7 @@ ul { margin: 0; padding-left: 1.2em; }
     .sub { display: none; width: 100%; padding: 0 0 10px 14px; }
     .has-sub.open .sub { display: block; }
     .menu .sub a { font-size: 16px; padding: 9px 4px; font-weight: 400; }
+    .sub-head { padding: 12px 4px 4px; font-size: 14px; }
     .menu .menu-cta { display: block; border: 0; padding-top: 18px; }
     .menu-cta .btn { width: 100%; }
 }
@@ -335,7 +338,7 @@ tr:last-child td { border-bottom: 0; }
 .site-footer .strip li:nth-child(3n) a { color: var(--navy); }
 .strip svg { width: 28px; height: 28px; }
 @keyframes strip { to { transform: translateX(-100%); } }
-.foot-grid { max-width: calc(var(--max) + 2 * var(--gut)); margin: 0 auto; padding: 48px var(--gut) 32px; display: grid; gap: 36px; grid-template-columns: 1.2fr 1.2fr .8fr 1.2fr; }
+.foot-grid { max-width: calc(var(--max) + 2 * var(--gut)); margin: 0 auto; padding: 48px var(--gut) 32px; display: grid; gap: 36px; grid-template-columns: 1.2fr 1.2fr 1.1fr .7fr 1.2fr; }
 .site-footer h2 { font-size: 19px; font-weight: 500; margin-bottom: 14px; }
 .foot-grid ul { padding-left: 18px; display: flex; flex-direction: column; gap: 7px; }
 .site-footer a { color: var(--ink); text-decoration: none; }
