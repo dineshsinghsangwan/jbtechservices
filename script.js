@@ -2,6 +2,7 @@
    JB TECH SERVICES · site script
    - mobile menu and services sub-menu
    - card slider
+   - background videos (hero and closing banner)
    - enquiry forms sent through EmailJS
    - current year in footer
    ========================================================= */
@@ -73,6 +74,48 @@
         window.addEventListener('resize', refresh);
         refresh();
     });
+
+    /* ---------- Background videos ----------
+       Loaded only when they come into view. Visitors who ask for less
+       motion or less data see the still picture instead. */
+    var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var saver = navigator.connection && navigator.connection.saveData;
+
+    if (!calm && !saver && 'IntersectionObserver' in window) {
+        var icon = function (path) {
+            return '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="' + path + '"/></svg>';
+        };
+        var watcher = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                var video = entry.target;
+                if (!entry.isIntersecting) { video.pause(); return; }
+                if (!video.src) { video.src = video.getAttribute('data-src'); }
+                if (!video.stopped) {
+                    var started = video.play();
+                    if (started) { started.catch(function () { /* still picture stays */ }); }
+                }
+            });
+        }, { rootMargin: '200px' });
+
+        Array.prototype.forEach.call(document.querySelectorAll('.bg-video'), function (video) {
+            var button = document.createElement('button');
+            var label = function () {
+                button.setAttribute('aria-label', video.stopped ? 'Play background video' : 'Pause background video');
+                button.innerHTML = icon(video.stopped ? 'M8 5v14l11-7z' : 'M7 5h4v14H7zM13 5h4v14h-4z');
+            };
+            video.muted = true;
+            button.type = 'button';
+            button.className = 'video-toggle';
+            button.addEventListener('click', function () {
+                video.stopped = !video.stopped;
+                if (video.stopped) { video.pause(); } else { video.play(); }
+                label();
+            });
+            label();
+            video.parentNode.appendChild(button);
+            watcher.observe(video);
+        });
+    }
 
     /* ---------- Footer year ---------- */
     var year = document.querySelectorAll('[data-year]');
