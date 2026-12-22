@@ -1,6 +1,7 @@
 /* =========================================================
    JB TECH SERVICES · site script
-   - mobile menu
+   - mobile menu and services sub-menu
+   - card slider
    - enquiry forms sent through EmailJS
    - current year in footer
    ========================================================= */
@@ -30,6 +31,48 @@
             if (e.target.closest('a')) { setOpen(false); }
         });
     }
+
+    /* ---------- Services sub-menu ---------- */
+    var subToggle = document.querySelector('.sub-toggle');
+
+    if (subToggle) {
+        var subItem = subToggle.parentNode;
+        var setSub = function (open) {
+            subItem.classList.toggle('open', open);
+            subToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        };
+        subToggle.addEventListener('click', function () {
+            setSub(!subItem.classList.contains('open'));
+        });
+        subItem.addEventListener('focusout', function (e) {
+            if (e.relatedTarget && !subItem.contains(e.relatedTarget)) { setSub(false); }
+        });
+        document.addEventListener('click', function (e) {
+            if (!subItem.contains(e.target)) { setSub(false); }
+        });
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') { setSub(false); }
+        });
+    }
+
+    /* ---------- Card slider ---------- */
+    Array.prototype.forEach.call(document.querySelectorAll('.slider'), function (slider) {
+        var buttons = slider.parentNode.querySelectorAll('.slide-nav button');
+        var refresh = function () {
+            var end = slider.scrollWidth - slider.clientWidth;
+            buttons[0].disabled = slider.scrollLeft <= 4;
+            buttons[1].disabled = slider.scrollLeft >= end - 4;
+        };
+        Array.prototype.forEach.call(buttons, function (button) {
+            button.addEventListener('click', function () {
+                var step = slider.children[1].offsetLeft - slider.children[0].offsetLeft;
+                slider.scrollBy({ left: step * Number(button.getAttribute('data-dir')), behavior: 'smooth' });
+            });
+        });
+        slider.addEventListener('scroll', refresh);
+        window.addEventListener('resize', refresh);
+        refresh();
+    });
 
     /* ---------- Footer year ---------- */
     var year = document.querySelectorAll('[data-year]');
